@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+
+    <h1>Technology Event Registration</h1>
+    <p>Register for our technology event.</p>
+
+    <form id="registrationForm">
+
+        <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="form-input">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" class="form-input">
+        </div>
+
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" class="form-input">
+        </div>
+
+        <div class="form-group">
+            <label for="technology">Technology</label>
+            <select id="technology" class="form-input">
+                <option value="">Select Technology</option>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+                <option>React</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">Accept Terms and Conditions</label>
+        </div>
+
+        <button type="submit" class="btn">Register</button>
+
+    </form>
+
+    <div id="message"></div>
+
+    <hr>
+
+    <h2>Participants</h2>
+    <p>Total Participants: <span id="participantCount">0</span></p>
+
+    <ul id="participantList"></ul>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
